@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orquestador · Boring × ChildFund · prototipo v2 — tres columnas: procesos · pasos del flujo · agente con trace auditable">
+  <title>Orquestador · ChildFund</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- ============ SIDEBAR — PROCESOS ============ -->
+    <aside class="sidebar">
+
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div class="brand-text">
+          <div class="brand-title">Orquestador</div>
+          <div class="brand-sub">ChildFund · Boring</div>
+        </div>
+      </div>
+
+      <div class="who">
+        <div class="who-row">
+          <span class="who-label">Trabajo como</span>
+          <span class="who-val">Outsourcing</span>
+        </div>
+        <div class="who-row">
+          <span class="who-label">País</span>
+          <span class="who-val">Bolivia</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+
+        <div class="nav-group">
+          <div class="nav-title">Perfil</div>
+          <ul>
+            <li class="nav-item active">
+              <span class="nav-dot"></span>
+              <span class="nav-name">Enrolamiento</span>
+              <span class="nav-badge">3</span>
+            </li>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">Unavailable · RAM</span>
+            </li>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">Desafiliación</span>
+              <span class="nav-badge alert">1</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-title">Correspondencia</div>
+          <ul>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">Welcome Letter</span>
+              <span class="nav-badge">47</span>
+            </li>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">Sponsor Letter</span>
+              <span class="nav-badge">12</span>
+            </li>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">Child Reply Letter</span>
+            </li>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">Initiated Letter</span>
+            </li>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">CPR · Progress Report</span>
+            </li>
+            <li class="nav-item">
+              <span class="nav-dot"></span>
+              <span class="nav-name">DFC · Donación + TYL</span>
+              <span class="nav-badge">18</span>
+            </li>
+          </ul>
+        </div>
+
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="sys-status">
+          <span class="sys-dot"></span>
+          Sistema OK · Anthropic + Gemini
+        </div>
+        <div class="sys-build">v0.2 · 28 may 2026</div>
+      </div>
+
+    </aside>
+
+
+    <!-- ============ CENTRO — PASOS DEL PROCESO ============ -->
+    <main class="process">
+
+      <header class="process-head">
+        <div>
+          <div class="crumb">Perfil · Bolivia</div>
+          <h1>Enrolamiento</h1>
+          <p class="process-sub">Inscripción de un niño/a al programa de patrocinio · 20 pasos del flujograma AS-IS</p>
+        </div>
+        <div class="process-tabs">
+          <button class="tab active">Pasos del proceso</button>
+          <button class="tab">Casos del mes <span class="tab-count">47</span></button>
+          <button class="tab">Auditoría</button>
+        </div>
+      </header>
+
+      <ol class="steps">
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Oficina Programa envía directrices y siglas al Socio Local</div>
+            <div class="step-meta">Oficina Programa · 12 may · automatizado</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Socio Local arma plan de enrolamiento según directrices</div>
+            <div class="step-meta">Socio Local · 14 may</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Difusión a familias y comunidades · charla de salvaguarda</div>
+            <div class="step-meta">Socio Local · 16-18 may</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Visitas domiciliarias según cronograma por área</div>
+            <div class="step-meta">Socio Local · 20-22 may</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Recolecta acuerdos parentales firmados (físico)</div>
+            <div class="step-meta">Socio Local · 22-24 may</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Captura datos del niño/a y hogar en Camel</div>
+            <div class="step-meta">Socio Local · 25 may · tablet offline</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Captura foto y narrativa en Camel</div>
+            <div class="step-meta">Socio Local · 25 may · Guía de fotos Abraham</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Control de calidad inicial · corrige con la familia si hay observaciones</div>
+            <div class="step-meta">Socio Local · 26 may</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Envía material al Prestador vía herramienta de trazabilidad</div>
+            <div class="step-meta">Socio Local · 26 may · Citraco (Bolivia)</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Prestador recibe y descarga material</div>
+            <div class="step-meta">Outsourcing · 27 may 08:14</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">1ª QA del Prestador · ¿cumple estándares operativos?</div>
+            <div class="step-meta">Outsourcing · 27 may · Eliana</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Traduce narrativa a inglés con control de calidad</div>
+            <div class="step-meta">Outsourcing · 27 may · LTE + revisión</div>
+          </div>
+        </li>
+
+        <li class="step done">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">2ª QA del Prestador · ¿cumple estándares de contenido?</div>
+            <div class="step-meta">Outsourcing · 28 may 08:42 · Cesia</div>
+          </div>
+        </li>
+
+        <li class="step active" id="step-current">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Registra al niño/a en Salesforce · genera child number</div>
+            <div class="step-meta">
+              <span class="meta-actor">Outsourcing</span>
+              <span class="meta-sep">·</span>
+              <span class="meta-state">en curso ahora — el agente está ayudando</span>
+            </div>
+            <div class="step-tag">paso activo · BO-04472</div>
+          </div>
+        </li>
+
+        <li class="step pending">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Back-up paralelo en Files Digitales</div>
+            <div class="step-meta">Outsourcing · OneDrive consolidado Bolivia</div>
+          </div>
+        </li>
+
+        <li class="step pending">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Renombra par PDF + JPG con el child number</div>
+            <div class="step-meta">Outsourcing · automatizable</div>
+          </div>
+        </li>
+
+        <li class="step pending">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Envía la foto al match de Oficina Internacional vía FTP</div>
+            <div class="step-meta">Outsourcing → Oficina Internacional</div>
+          </div>
+        </li>
+
+        <li class="step pending">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Copia el child number a Camel y cambia estado del niño</div>
+            <div class="step-meta">Outsourcing · paso burocrático no completado consistentemente · Q-E9</div>
+          </div>
+        </li>
+
+        <li class="step pending">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Monitoreo Oficina Programa × 3 (Camel · Prestador · Cuota socios)</div>
+            <div class="step-meta">Oficina Programa · semanal</div>
+          </div>
+        </li>
+
+        <li class="step pending">
+          <span class="step-mark"></span>
+          <div class="step-body">
+            <div class="step-title">Oficina Internacional hace match foto-narrativa-registro en SF</div>
+            <div class="step-meta">Oficina Internacional · cierre del flujo</div>
+          </div>
+        </li>
+
+      </ol>
+
+    </main>
+
+
+    <!-- ============ DERECHA — ASISTENTE DEL PROCESO ============ -->
+    <aside class="assistant">
+
+      <header class="assistant-head">
+        <div>
+          <div class="assistant-title">Asistente del proceso</div>
+          <div class="assistant-sub">Enrolamiento · niño BO-04472 · Cochabamba</div>
+        </div>
+        <button class="assistant-min" aria-label="Minimizar">⌃</button>
+      </header>
+
+      <div class="thread">
+
+        <!-- turno 1: usuario -->
+        <div class="turn user">
+          <div class="bubble">
+            Validar el formulario de enrolamiento BO-04472 antes de mandarlo a Salesforce
+          </div>
+          <div class="t-stamp">09:14</div>
+        </div>
+
+        <!-- turno 1: agente con progress card -->
+        <div class="turn agent">
+          <div class="agent-name">Orquestador <span class="agent-tag">validar formulario</span></div>
+
+          <article class="progress">
+            <header class="progress-head">
+              <span class="progress-title">Progreso</span>
+              <span class="progress-status done">4 de 4 · completado</span>
+            </header>
+            <ol class="progress-steps">
+              <li class="ps done">
+                <span class="ps-num">1</span>
+                <div class="ps-body">
+                  <div class="ps-title">Pre-filtro de salvaguarda</div>
+                  <div class="ps-sub">42 inputs evaluados · 0 alertas</div>
+                </div>
+              </li>
+              <li class="ps done">
+                <span class="ps-num">2</span>
+                <div class="ps-body">
+                  <div class="ps-title">Intención detectada</div>
+                  <div class="ps-sub">validar formulario · módulo Enrolamiento</div>
+                </div>
+              </li>
+              <li class="ps done">
+                <span class="ps-num">3</span>
+                <div class="ps-body">
+                  <div class="ps-title">Validación de campos y firmas</div>
+                  <div class="ps-sub">3 firmas digitales · 1 huella física · 2 campos faltantes detectados</div>
+                </div>
+              </li>
+              <li class="ps done">
+                <span class="ps-num">4</span>
+                <div class="ps-body">
+                  <div class="ps-title">Post-filtro de salvaguarda</div>
+                  <div class="ps-sub">contenido seguro · sin datos personales expuestos</div>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <div class="agent-body">
+            El formulario <strong>BO-04472</strong> <em>no está listo</em> para Salesforce. Faltan <strong>2 campos</strong>: dirección de la comunidad y narrativa en inglés. La foto adjunta pesa <strong>11.4 MB</strong> (regla: máximo 4 MB). Generé un reporte con las correcciones.
+          </div>
+
+          <div class="agent-output">
+            <div class="output-file">
+              <div class="output-icon">PDF</div>
+              <div class="output-meta">
+                <div class="output-name">validacion-BO-04472.pdf</div>
+                <div class="output-sub">3 páginas · 218 KB · generado 09:15</div>
+              </div>
+              <button class="btn small">Descargar</button>
+            </div>
+          </div>
+
+          <div class="t-stamp">09:15</div>
+        </div>
+
+        <!-- turno 2: usuario -->
+        <div class="turn user">
+          <div class="bubble">
+            Genera la narrativa de bienvenida para el niño BO-04472
+          </div>
+          <div class="t-stamp">09:18</div>
+        </div>
+
+        <!-- turno 2: agente con progress en curso -->
+        <div class="turn agent">
+          <div class="agent-name">Orquestador <span class="agent-tag">generar narrativa</span></div>
+
+          <article class="progress">
+            <header class="progress-head">
+              <span class="progress-title">Progreso</span>
+              <span class="progress-status running">3 de 4 · en curso</span>
+            </header>
+            <ol class="progress-steps">
+              <li class="ps done">
+                <span class="ps-num">1</span>
+                <div class="ps-body">
+                  <div class="ps-title">Pre-filtro de salvaguarda</div>
+                  <div class="ps-sub">input limpio · sin datos personales</div>
+                </div>
+              </li>
+              <li class="ps done">
+                <span class="ps-num">2</span>
+                <div class="ps-body">
+                  <div class="ps-title">Intención detectada</div>
+                  <div class="ps-sub">generar narrativa · PoC 3 · idioma inglés</div>
+                </div>
+              </li>
+              <li class="ps running">
+                <span class="ps-num">3</span>
+                <div class="ps-body">
+                  <div class="ps-title">Generación de narrativa <span class="ps-pulse"></span></div>
+                  <div class="ps-sub">Claude Opus 4.7 · estructura mínima SOP · familia + ingresos + niño</div>
+                </div>
+              </li>
+              <li class="ps pending">
+                <span class="ps-num">4</span>
+                <div class="ps-body">
+                  <div class="ps-title">Post-filtro de salvaguarda</div>
+                  <div class="ps-sub">esperando…</div>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <div class="agent-body">
+            Borrador (sujeto al post-filtro):
+          </div>
+
+          <blockquote class="draft">
+            <p>"Diego is a 9-year-old boy who lives with his mother and younger sister in Cochabamba, Bolivia. His family earns approximately USD 180 per month from his mother's work as a seamstress. Diego enjoys playing soccer with his cousins and drawing dinosaurs in his school notebook. He is in third grade and his favorite subject is mathematics."</p>
+            <footer class="draft-foot">
+              <span>123 palabras · EN · Claude Opus 4.7</span>
+              <span class="draft-sep">·</span>
+              <span>fuente: ficha BO-04472, narrativa ES original</span>
+            </footer>
+          </blockquote>
+
+          <div class="t-stamp">09:18</div>
+        </div>
+
+      </div>
+
+      <!-- acciones rápidas -->
+      <div class="quick">
+        <button class="chip">Validar formulario</button>
+        <button class="chip">Generar narrativa</button>
+        <button class="chip">Marcar paso completo</button>
+        <button class="chip subtle">Saltar al siguiente caso</button>
+      </div>
+
+      <!-- composer -->
+      <div class="composer">
+        <input type="text" placeholder="Escribí lo que querés pedirle al asistente…" aria-label="Mensaje al asistente">
+        <button class="send" aria-label="Enviar">→</button>
+      </div>
+
+    </aside>
+
+  </div>
+</body>
+</html>
